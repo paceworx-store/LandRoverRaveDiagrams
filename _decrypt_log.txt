@@ -1,0 +1,4 @@
+RAVE decrypt log — 1304 PDFs
+
+
+DONE decrypted=1086 copied=218 skipped=0 failed=0
